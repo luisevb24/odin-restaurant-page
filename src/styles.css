@@ -1,0 +1,73 @@
+:root {
+    --light: #DDE4EB;
+    --dark: #1E2B36;
+    --dark-blue: #3E4D66;
+    --light-blue: #516B7A;
+    box-sizing: border-box;
+}
+
+
+body {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: 'Inter Tight', sans-serif;
+    color: var(--light);
+    background-color: var(--dark);
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 55px;
+    align-items: center;
+}
+
+
+nav>button {
+    padding: 10px;
+    font-size: 1.1rem;
+    background-color: var(--dark-blue);
+    color: var(--light);
+    border-radius: 10px;
+    border: none;
+}
+
+nav>button:hover {
+    background-color: var(--light-blue);
+}
+
+nav>button.selected {
+    background-color: var(--light-blue);
+    outline: 2px solid var(--light);
+}
+
+nav>button:active {
+    outline: 2px solid var(--light);
+}
+
+#content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 50%;
+}
+
+.restaurantP {
+    font-size: 1.5rem;
+    padding: 20px;
+}
+
+.menuImg {
+    width: 300px;
+}
+
+.menuPrice {
+    font-size: 1.3rem;
+}
+
+.contactImg {
+    width: 700px;
+}
